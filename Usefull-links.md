@@ -1,1 +1,5 @@
-Welcome to the NetworkAdmin wiki!
+# Usefull links for the project:
+
+## Shemas: 
+
+* https://online.visual-paradigm.com/fr/
