@@ -11,4 +11,4 @@ The project is mainly made in french.
 
 * [Trello](https://trello.com/b/XHDzqFeA/projet-admin)
 
-* [Probleme statement](https://github.com/AllanFontaine/NetworkAdmin/blob/master/Admin-enonc%C3%A9-projet.pdf) 
+* [Project statement](https://github.com/AllanFontaine/NetworkAdmin/blob/master/Admin-enonc%C3%A9-projet.pdf) 
