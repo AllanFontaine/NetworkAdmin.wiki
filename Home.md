@@ -2,6 +2,11 @@
 
 Here you'll find the wiki about our project in Network administration.
 
+Members:
+* Tom Ozoraï
+* Allan Fontaine
+* Anh-Emile Pham
+
 The project is mainly made in french.
 
 * [Trello](https://trello.com/b/XHDzqFeA/projet-admin)
