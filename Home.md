@@ -4,6 +4,6 @@ Here you'll find the wiki about our project in Network administration.
 
 The project is mainly made in french.
 
-* Link to the Trello : https://trello.com/b/XHDzqFeA/projet-admin
+* [Trello] https://trello.com/b/XHDzqFeA/projet-admin
 
-* Probleme statement : 
+* [Probleme statement] (https://github.com/AllanFontaine/NetworkAdmin/blob/master/Admin-enonc%C3%A9-projet.pdf) 
