@@ -3,7 +3,7 @@
 Here you'll find the wiki about our project in Network administration.
 
 Members:
-* Tom Ozoraï
+* Tom Ozorai
 * Allan Fontaine
 * Anh-Emile Pham
 
