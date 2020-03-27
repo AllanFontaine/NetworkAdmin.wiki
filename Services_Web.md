@@ -8,6 +8,8 @@ docker run --name mynginx -P -d nginx
 (docker-compose up -d web)
 
 ### How to configure
+/etc/nginx/sites-enabled/default
+/etc/nginx/sites-available/default
 
 ### Maintenance operations
 service docker status
