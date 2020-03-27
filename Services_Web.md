@@ -5,6 +5,7 @@ Here you'll be able to find all the technicals information about the web service
 
 ### How to install
 docker run --name mynginx -P -d nginx
+(docker-compose up -d web)
 
 ### How to configure
 
