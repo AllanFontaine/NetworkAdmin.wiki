@@ -4,6 +4,7 @@ Here you'll be able to find all the technicals information about the Mail servic
 ## This wiki is still under construction
 
 ### How to install
+docker-compose up -d mail
 
 ### How to configure
 
