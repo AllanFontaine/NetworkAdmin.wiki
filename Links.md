@@ -23,3 +23,7 @@
 ## DNS server:
 
 * https://www.supinfo.com/articles/single/1709-mise-place-serveur-dns-avec-bind9
+
+## Mail server: 
+
+* https://www.siteground.com/tutorials/email/protocols-pop3-smtp-imap/
