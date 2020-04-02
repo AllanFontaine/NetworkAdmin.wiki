@@ -27,3 +27,4 @@
 ## Mail server: 
 
 * https://www.siteground.com/tutorials/email/protocols-pop3-smtp-imap/
+* https://www.youtube.com/watch?v=uQ2tQuiJmxs
