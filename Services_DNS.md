@@ -4,9 +4,13 @@ Here you'll be able to find all the technicals information about the DNS service
 ## This wiki is still under construction
 
 ### How to install
+Dockerfile
+Docker build
+Docker run
 
 ### How to configure
 
+docker exec -it <nom_Container> bash
 ### Maintenance operations
 
 ### How can I be sure it works?
