@@ -14,5 +14,6 @@ docker exec -it <nom_Container> bash
 ### Maintenance operations
 
 ### How can I be sure it works?
+On vps, exec a user and dig@ip
 
 ### Troubleshooting/ debugging
