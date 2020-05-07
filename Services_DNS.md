@@ -13,6 +13,20 @@ docker run -dit -p 53:53/udp soa
 docker exec -it <nom_Container> bash
 
 bring all the configuration files into etc/bind/ folder
+#### Config files:
+
+* db.internal.wt2-1.ephec-ti.be	
+
+* db.wt2-1.ephec-ti.be	
+
+* named.conf	
+
+* named.conf.default-zone	
+
+* named.conf.local	
+
+* named.conf.options
+
 ### Maintenance operations
 
 ### How can I be sure it works?
