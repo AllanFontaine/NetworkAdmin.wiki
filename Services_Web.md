@@ -16,9 +16,9 @@ docker exec -it <nom_Container> bash<br>
 /etc/nginx/sites-available/default
 
 ### Maintenance operations
-service docker status
-docker info
-ls /etc/nginx/nginx.conf
+service docker status<br>
+docker info<br>
+ls /etc/nginx/nginx.conf<br>
 docker ps
 ### How can I be sure it works?
 curl http://localhost:32770 <br>
