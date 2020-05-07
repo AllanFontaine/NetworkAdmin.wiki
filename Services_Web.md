@@ -23,8 +23,8 @@ ls /etc/nginx/nginx.conf<br>
 docker ps
 ### How can I be sure it works?
 
-####go to:
-http://www.wt2-1.ephec-ti.be/
-http://51.178.41.88
+#### go to:<br>
+http://www.wt2-1.ephec-ti.be/<br>
+http://51.178.41.88<br>
 
 ### Troubleshooting/ debugging
