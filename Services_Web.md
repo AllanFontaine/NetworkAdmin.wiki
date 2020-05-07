@@ -4,11 +4,14 @@ Here you'll be able to find all the technicals information about the web service
 ## This wiki is still under construction
 
 ### How to install
-docker run --name mynginx -P -d nginx
-<br> or 
-(docker-compose up -d web)
+
+docker build -t www .
+
+docker run -dit -p 80:80 -p 443:443 www
 
 ### How to configure
+
+docker exec -it <nom_Container> bash<br>
 /etc/nginx/sites-enabled/default <br>
 /etc/nginx/sites-available/default
 
