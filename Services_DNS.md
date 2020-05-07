@@ -11,6 +11,8 @@ docker run -dit -p 53:53/udp soa
 ### How to configure
 
 docker exec -it <nom_Container> bash
+
+bring all the configuration files into etc/bind/ folder
 ### Maintenance operations
 
 ### How can I be sure it works?
