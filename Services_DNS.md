@@ -4,9 +4,9 @@ Here you'll be able to find all the technicals information about the DNS service
 ## This wiki is still under construction
 
 ### How to install
-Dockerfile
-Docker build
-Docker run
+docker build -t soa .
+
+docker run -dit -p 53:53/udp soa
 
 ### How to configure
 
