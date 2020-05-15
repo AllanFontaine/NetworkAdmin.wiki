@@ -1,14 +1,12 @@
 # Welcome to the NetworkAdmin wiki!
 
-Here you'll find the wiki about our project in Network administration.
+### Here you'll find the informations about our project in Network administration
 
-Members:
-* Tom Ozorai
-* Allan Fontaine
-* Anh-Emile Pham
+(_The project is mainly made in french._)
+**Group 2TL2-1:**
 
-The project is mainly made in french.
+- **Members:**
+  [Anh-Emile Pham](https://github.com/EXSamus) | [Tom Ozorai](https://github.com/Noscuro52) | [Allan Fontaine](https://github.com/AllanFontaine)
 
-* [Trello](https://trello.com/b/XHDzqFeA/projet-admin)
-
-* [Project statement](https://github.com/AllanFontaine/NetworkAdmin/blob/master/Admin-enonc%C3%A9-projet.pdf) 
+- **Ressources:**
+  [Trello](https://trello.com/b/XHDzqFeA/projet-admin) | [Project statement](https://github.com/AllanFontaine/NetworkAdmin/blob/master/Admin-enonc%C3%A9-projet.pdf)
