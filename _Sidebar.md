@@ -1,18 +1,19 @@
 1. **Accueil** <br>
    1.1 [**Description and specification**](https://github.com/AllanFontaine/NetworkAdmin/wiki)<br>
-   1.2 [**Missions and difficulties**]()<br>
+   1.2 [**Missions and difficulties**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Missions)<br>
    1.3 [**Usefull links**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Links)<br>
    1.4 [**Vps informations**](https://github.com/AllanFontaine/NetworkAdmin/wiki/VPS-Adresses)
 2. **Reports & Shemas** <br>
-   2.1 [**Rapports**]()
+   2.1 [**Reports**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Reports)
+   2.2 [**Shemas**]()
 3. **Installation & Configuration** <br>
-   3.1 [**Installation**]() <br>
-   3.2 [**Configuration**]()
+   3.1 [**Installation**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Installation) <br>
+   3.2 [**Configuration**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Configuration)
 4. **Monitoring & Troubleshooting** <br>
-   4.1 [**Monitoring**]()<br>
-   4.2 [**Troubleshooting & Debugging**]()
+   4.1 [**Monitoring**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Monitoring)<br>
+   4.2 [**Troubleshooting & Debugging**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Troubleshooting-Debugging)
 5. **Possibles ameliorations**
-   5.1 [**Ameliorations**]()
+   5.1 [**Ameliorations**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Ameliorations)
 6. **Services**
    6.1 [**Service DNS**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Services_DNS)<br>
    6.2 [**Service Web**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Services_Web)<br>
