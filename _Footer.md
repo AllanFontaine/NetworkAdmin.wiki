@@ -1,7 +1,6 @@
-[**Gith EXSamus**](https://github.com/EXSamus) | 
-[**Git Noscuro52**](https://github.com/Noscuro52) | 
+[**Gith EXSamus**](https://github.com/EXSamus) |
+[**Git Noscuro52**](https://github.com/Noscuro52) |
 [**Git AllanFontaine**](https://github.com/AllanFontaine)<br>
-[Repository DockerHub]() | 
-[Repository GitHub](https://github.com/AllanFontaine/NetworkAdmin) | 
-[Wiki](https://github.com/AllanFontaine/NetworkAdmin/wiki) 
-
+[_Repository DockerHub_]() |
+[_Repository GitHub_](https://github.com/AllanFontaine/NetworkAdmin) |
+[_Wiki_](https://github.com/AllanFontaine/NetworkAdmin/wiki)
