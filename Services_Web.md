@@ -14,7 +14,8 @@ docker run -dit -p 80:80 -p 443:443 www
 docker exec -it <nom_Container> bash<br>
 
 Put all the config files in this folder:<br>
-/etc/nginx/sites-available/default
+/etc/nginx/sites-available/<br>
+/etc/nginx/sites-enabled/
 
 ### Maintenance operations
 service docker status<br>
