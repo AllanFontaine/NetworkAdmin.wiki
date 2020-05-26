@@ -2,7 +2,7 @@
 
 ### Here you'll find the informations about our project in Network administration.
 
-(_The project is mainly made in french._) <br>
+(_The project is partialy made in french._) <br>
 
 #### Group 2TL2-1:
 
