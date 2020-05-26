@@ -24,7 +24,7 @@ docker ps
 ### How can I be sure it works?
 
 #### go to:<br>
-http://www.wt2-1.ephec-ti.be/<br>
-http://51.178.41.88<br>
+https://www.wt2-1.ephec-ti.be/<br>
+https://b2b.wt2-1.ephec-ti.be<br>
 
 ### Troubleshooting/ debugging
