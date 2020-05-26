@@ -22,6 +22,8 @@ service docker status<br>
 docker info<br>
 ls /etc/nginx/nginx.conf<br>
 docker ps
+nginx -t
+
 ### How can I be sure it works?
 
 #### go to:<br>
