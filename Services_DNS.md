@@ -35,3 +35,7 @@ On vps, exec a user and dig@ip
 ### Troubleshooting/ debugging
 
 ### DialPlan
+
+|__User__|__Dial__|__What are their rights__|
+| :----: | :----: | :----: |
+|Directeur| 1100 | Peut joindre tout le monde mais ne peut être joint que par la secrétaire |
