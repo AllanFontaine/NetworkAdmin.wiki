@@ -10,7 +10,8 @@ docker run -dit -p 53:53/udp soa
 
 ### How to configure
 
-docker exec -it <nom_Container> bash
+docker 
+exec -it <nom_Container> bash
 
 bring all the configuration files into etc/bind/ folder
 #### Config files:
@@ -34,8 +35,3 @@ On vps, exec a user and dig@ip
 
 ### Troubleshooting/ debugging
 
-### DialPlan
-
-|__User__|__Dial__|__What are their rights__|
-| :----: | :----: | :----: |
-|Directeur| 1100 | Peut joindre tout le monde mais ne peut être joint que par la secrétaire |
