@@ -37,3 +37,5 @@
 ## VOIP:
 
 - [Tutoriel VOIP Youtube](https://www.youtube.com/watch?v=B9jxYZM-Y58&feature=share&fbclid=IwAR37GuqFX7zPvjHfZcU9F5GORIcPp2DCIlfZu_YB5qvPU49POBiBS0UFl0M)
+
+- [Infos sur les lignes de commandes](http://www.asteriskdocs.org/en/2nd_Edition/asterisk-book-html-chunk/asterisk-APP-A-SECT-2.html)
