@@ -17,6 +17,3 @@ sudo curl -o env-mailserver https://raw.githubusercontent.com/tomav/docker-mails
 ### How can I be sure it works?
 sudo telnet localhost 25 <br>
 sudo netstat -tnl
-
-
-### Troubleshooting/ debugging
