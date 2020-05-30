@@ -13,5 +13,3 @@ docker run -dit -p 53:53/udp soa
 ### How can I be sure it works?
 On vps, exec a user and dig@ip
 
-### Troubleshooting/ debugging
-
