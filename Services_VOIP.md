@@ -5,6 +5,7 @@ Here you'll be able to find all the technicals information about the VOIP servic
 
 |__User__|__Dial__|__Description__|
 | :----: | :----: | :----: |
+|Internet acces|contact@woodytoys.be|Woodytoys is accessible in VOIP from that address|
 |Outside | 0X | Call the sip provider to do external calls with what was dial.  |
 |Direction| 1100 | Can join everyone inside and outside but can only be joined via the secretaire. |
 |Secretariat| 1200 | Can join and be joined by everyone inside the company. It's also the only one that can be called from outside. |
