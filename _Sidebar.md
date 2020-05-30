@@ -6,20 +6,17 @@
 2. **Reports & Shemas** <br>
    2.1 [**Reports**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Reports)<br>
    2.2 [**Shemas**]()
-3. **Installation & Configuration** <br>
+3. **Installation** <br>
    3.1 [**Service DNS**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Services_DNS)<br>
    3.2 [**Service Web**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Services_Web)<br>
    3.3 [**Service Mail**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Services_Mail)<br>
    3.4 [**Service VOIP**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Services_VOIP)
-4. **Monitoring & Troubleshooting** <br>
-   4.1 [**Monitoring**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Monitoring)<br>
-   4.2 [**Troubleshooting & Debugging**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Troubleshooting-Debugging)
-5. **Possibles ameliorations** <br>
-   5.1 [**Ameliorations**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Ameliorations)
-6. **Services** <br>
-   6.1 [**Service DNS**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Services_DNS)<br>
-   6.2 [**Service Web**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Services_Web)<br>
-   6.3 [**Service Mail**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Services_Mail)<br>
-   6.4 [**Service VOIP**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Services_VOIP)<br>
+4. **Configuration** <br>
+
+5. **Monitoring & Troubleshooting** <br>
+   5.1 [**Monitoring**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Monitoring)<br>
+   5.2 [**Troubleshooting & Debugging**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Troubleshooting-Debugging)
+6. **Possibles ameliorations** <br>
+   6.1 [**Ameliorations**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Ameliorations)
 7. **Conclusion**<br>
-   7.1 [**Conclusion**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Conclusion)
+   .1 [**Conclusion**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Conclusion)
