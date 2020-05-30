@@ -20,4 +20,6 @@
    6.1 [**Service DNS**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Services_DNS)<br>
    6.2 [**Service Web**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Services_Web)<br>
    6.3 [**Service Mail**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Services_Mail)<br>
-   6.4 [**Service VOIP**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Services_VOIP)
+   6.4 [**Service VOIP**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Services_VOIP)<br>
+7. **Conclusion**<br>
+   7.1[**Conclusion**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Conclusion)
