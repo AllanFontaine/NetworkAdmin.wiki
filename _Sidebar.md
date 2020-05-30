@@ -12,7 +12,9 @@
    3.3 [**Service Mail**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Services_Mail)<br>
    3.4 [**Service VOIP**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Services_VOIP)
 4. **Configuration** <br>
-
+   4.1 [**Service DNS**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Configuration_DNS)<br>
+   4.2 [**Service Web**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Configuration_Web)<br>
+   4.3 [**Service Mail**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Configuration_Mail)<br>
 5. **Monitoring & Troubleshooting** <br>
    5.1 [**Monitoring**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Monitoring)<br>
    5.2 [**Troubleshooting & Debugging**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Troubleshooting-Debugging)
