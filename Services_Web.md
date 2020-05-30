@@ -21,5 +21,3 @@ nginx -t
 #### go to:<br>
 https://www.wt2-1.ephec-ti.be/<br>
 https://b2b.wt2-1.ephec-ti.be<br>
-
-### Troubleshooting/ debugging
