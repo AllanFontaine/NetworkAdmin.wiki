@@ -24,3 +24,4 @@
    6.2 [**Feedback mission 3**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Feedback-mission-3)
 7. **Conclusion**<br>
    7.1 [**Conclusion**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Conclusion)
+   7.2 [Personal conclusions](https://github.com/AllanFontaine/NetworkAdmin/wiki/Conclusion#conclusions-personnelles-)
