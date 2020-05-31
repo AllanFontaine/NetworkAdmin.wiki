@@ -2,7 +2,7 @@
 
 ## DNS
 * Dig
-* Nmap
+* Nmap (nmap -p 53 "51.178.XX.XX")
 
 ## Web
 
