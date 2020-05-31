@@ -11,4 +11,4 @@
 ## VOIP
 * asterisk -rdddd (ligne de commande avec du debbuging)
 * asterisk -vvvc (diagnostic)
-*  SIP SET DEBUG PEER "user"
+* SIP SET DEBUG PEER "user"
