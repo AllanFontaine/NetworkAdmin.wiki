@@ -1,6 +1,8 @@
 # Troubleshooting
 
 ## DNS
+* Dig
+* Nmap
 
 ## Web
 
