@@ -22,4 +22,4 @@
 6. **Possibles ameliorations** <br>
    6.1 [**Ameliorations**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Ameliorations)
 7. **Conclusion**<br>
-   .1 [**Conclusion**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Conclusion)
+   7.1 [**Conclusion**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Conclusion)
