@@ -23,5 +23,6 @@
    6.1 [**Ameliorations**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Ameliorations) <br>
    6.2 [**Feedback mission 3**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Feedback-mission-3)
 7. **Conclusion**<br>
-   7.1 [**Conclusion**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Conclusion)
-   7.2 [Personal conclusions](https://github.com/AllanFontaine/NetworkAdmin/wiki/Conclusion#conclusions-personnelles-)
+   7.1 [__Conclusion__](https://github.com/AllanFontaine/NetworkAdmin/wiki/Conclusion)
+   7.2 [__General Conclusion__]
+   7.3 [Personal conclusions](https://github.com/AllanFontaine/NetworkAdmin/wiki/Conclusion#conclusions-personnelles-)
