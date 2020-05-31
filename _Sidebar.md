@@ -23,6 +23,7 @@
    6.1 [**Ameliorations**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Ameliorations) <br>
    6.2 [**Feedback mission 3**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Feedback-mission-3)
 7. **Conclusion**<br>
-   7.1 [__Conclusion__](https://github.com/AllanFontaine/NetworkAdmin/wiki/Conclusion)
-   7.2 [__General Conclusion__]
-   7.3 [Personal conclusions](https://github.com/AllanFontaine/NetworkAdmin/wiki/Conclusion#conclusions-personnelles-)
+   7.1 [__Conclusion__](https://github.com/AllanFontaine/NetworkAdmin/wiki/Conclusion)<br>
+   7.2 [__General Conclusion__](https://github.com/AllanFontaine/NetworkAdmin/wiki/Conclusion#conclusion-g%C3%A9n%C3%A9rale-)<br>
+   7.3 [__Team Management__](https://github.com/AllanFontaine/NetworkAdmin/wiki/Conclusion#gestion-de-l%C3%A9quipe-et-r%C3%A9partition-des-t%C3%A2ches-)
+   7.4 [__Personal conclusions__](https://github.com/AllanFontaine/NetworkAdmin/wiki/Conclusion#conclusions-personnelles-)
