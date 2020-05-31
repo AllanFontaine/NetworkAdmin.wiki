@@ -2,6 +2,7 @@
 ## Gestion de l'équipe et répartition des tâches : 
 ### Emile
 ### Tom
+* Schémas
 * Serveur web
 * Sécurité (ssh/fail2ban + user)
 * Début VoIP
