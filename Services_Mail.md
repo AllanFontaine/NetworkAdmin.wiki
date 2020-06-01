@@ -1,9 +1,7 @@
 # Mail services
 Here you'll be able to find all the technicals information about the Mail services that were implemented.
 
-## This wiki is still under construction
-
-### How to install
+## How to install
 sudo docker pull tvial/docker-mailserver:latest
 
 sudo curl -o setup.sh https://raw.githubusercontent.com/tomav/docker-mailserver/master/setup.sh; chmod a+x ./setup.sh
