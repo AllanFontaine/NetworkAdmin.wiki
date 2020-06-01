@@ -14,9 +14,8 @@ Here you'll be able to find all the technicals information about the VOIP servic
 |Commercial| 1500 1501 1502 | Can join everyone inside (except for the director) and outside. 1500 is for the commercial service and the other two are two posts. |
 
 
-## This wiki is still under construction
-
 ### How to install
+follow the instructions of this [link](https://computingforgeeks.com/how-to-install-asterisk-16-lts-on-ubuntu-debian-linux/)
 
 ### How to configure
 
