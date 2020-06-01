@@ -6,15 +6,12 @@ Here you'll be able to find all the technicals information about the web service
 #### first, you have to download the dockerfile, the folders and files from the github at: <br>
 NetworkAdmin/Projet admin réseau/DMZ_Emile/Serveur Web/original_www/<br>
 #### then run the command to build the docker image: <br>
-docker build -t www . <br>
+* docker build -t www . <br>
 #### then run the command to run the docker image: <br>
-docker run -dit -p 80:80 -p 443:443 www <br>
-
+* docker run -dit -p 80:80 -p 443:443 www <br>
 #### go into the docker and start the service: <br>
-
-docker exec -it <id_docker> bash
-
-service nginx start
+* docker exec -it <id_docker> bash <br>
+* service nginx start <br>
 
 ### Maintenance operations
 service docker status<br>
