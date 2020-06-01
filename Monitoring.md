@@ -5,7 +5,7 @@
 * Exec bind9-query /var/net-snmp/bind96-stats-get.sh incoming_requests:query
 
 ## Web
-
+* On peut
 ## Mail
 * Nagios
 ## VoIP

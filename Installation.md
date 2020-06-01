@@ -25,3 +25,12 @@
 `sudo curl -o env-mailserver https://raw.githubusercontent.com/tomav/docker-mailserver/master/env-mailserver.dist`
 
 ## VOIP
+
+`cd /usr/src/asterisk-17.4.0/contrib/scripts`
+`./install_prereq install`
+`./configure`
+`make menuselect`
+`make && make install`
+`make samples`
+`make config`
+`make install-logrotate`

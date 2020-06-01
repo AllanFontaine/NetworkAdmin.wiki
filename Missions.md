@@ -25,9 +25,12 @@
 - ### Progression
     Ayant pris déjà énormément de retard nous avons du nous focaliser sur la résolution de nôtre problème au niveau du DNS. Problème qui fut résolu. Nous avions donc à ce stade un DNS fonctionnel, un début de web et un début de mail mais nous n'avions pas encore toucher à VOIP.
 - ### Difficultés
-   Nous n'avons pas toucher à VOIP et nous travaillions sur les autres services et nous n'avions pas vraiment de difficultés avec ceux-ci
+   Nous n'avons pas toucher à VOIP et nous travaillions sur les autres services et nous n'avions pas vraiment de difficultés avec ceux-ci.
 ## Mission 4
 
-- ### But de la mission
+- ### But de la mission : Finir le projet
+    Cette mission n'en ai pas vraiment une mais fait plus office de délivrable final. Il fallait du coup terminer le plus possibles tout le projet.
 - ### Progression
+    Nous avons du mettre en place et configurer le voip, chose qui fut faite. Nous cloturons donc le projet sur le service Voip fonctionnel.
 - ### Difficultés
+    Problèmes de lancement du service Voip mais qui a été résolu assez vite au final. 
