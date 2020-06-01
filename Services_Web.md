@@ -17,7 +17,7 @@ NetworkAdmin/Projet admin réseau/DMZ_Emile/Serveur Web/original_www/<br>
 service docker status<br>
 docker info<br>
 ls /etc/nginx/nginx.conf<br>
-docker ps
+docker ps <br>
 nginx -t
 
 ### How can I be sure it works?
