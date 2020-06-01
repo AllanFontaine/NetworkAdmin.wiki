@@ -16,8 +16,3 @@ Here you'll be able to find all the technicals information about the VOIP servic
 
 ### How to install
 follow the instructions of this [link](https://computingforgeeks.com/how-to-install-asterisk-16-lts-on-ubuntu-debian-linux/)
-
-### How to configure
-
-### How can I be sure it works?
-
