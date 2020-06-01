@@ -1,6 +1,12 @@
 ## Conclusion générale :
 ## Gestion de l'équipe et répartition des tâches : 
 ### Emile
+* DNS (SOA/Resolver)
+* Server Mail
+* Server Web
+* Database 
+* Securité (UFW)
+
 ### Tom
 * Schémas
 * Serveur web
