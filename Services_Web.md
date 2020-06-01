@@ -10,6 +10,12 @@ docker build -t www . <br>
 #### then run the command to run the docker image: <br>
 docker run -dit -p 80:80 -p 443:443 www <br>
 
+#### go into the docker and start the service: <br>
+
+docker exec -it <id_docker> bash
+
+service nginx start
+
 ### Maintenance operations
 service docker status<br>
 docker info<br>
