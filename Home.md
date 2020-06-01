@@ -16,12 +16,5 @@
 
 The company WoodyToys, a company that handcraft woody toys, contacted us to update their network infrastructure. They want us to set up different network services : dns, web, mail and voip.
 
-#### Specifications
-
-- **Mise en place d'un service DNS**
-
-- **Mise en place d'un service Web**
-
-- **Mise en place d'un service Mail**
-
-- **Mise en place d'un service VOIP**
+#### setting up this project <br>
+You have to clone this github into you VPS or PC <br>
