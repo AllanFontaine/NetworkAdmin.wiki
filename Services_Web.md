@@ -1,9 +1,9 @@
 # Web service
 Here you'll be able to find all the technicals information about the web services that were implemented.
 
-## This wiki is still under construction
-
 ### How to install
+
+#### first, you have to download the dockerfile, the folders and files from the github at: <br>
 
 docker build -t www .
 
