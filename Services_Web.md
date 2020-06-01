@@ -4,10 +4,11 @@ Here you'll be able to find all the technicals information about the web service
 ### How to install
 
 #### first, you have to download the dockerfile, the folders and files from the github at: <br>
-
-docker build -t www .
-
-docker run -dit -p 80:80 -p 443:443 www
+NetworkAdmin/Projet admin réseau/DMZ_Emile/Serveur Web/original_www/<br>
+#### then run the command to build the docker image: <br>
+docker build -t www . <br>
+#### then run the command to run the docker image: <br>
+docker run -dit -p 80:80 -p 443:443 www <br>
 
 ### Maintenance operations
 service docker status<br>
