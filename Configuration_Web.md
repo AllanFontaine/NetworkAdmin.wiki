@@ -10,6 +10,10 @@ docker exec -it <nom_Container> bash<br>
 wt2-1.ephec-ti.be<br>
 intranet.wt2-1.ephec-ti.be<br>
 b2b.wt2-1.ephec-ti.be<br>
+
+if you want to check the configuration of your files: <br>
+* named-checkconf
+
 ### if you want to add pages to the websites: <br>
 B2B: /var/www/b2b/ <br>
 www: /var/www/html/ <br>
