@@ -20,8 +20,5 @@ Here you'll be able to find all the technicals information about the VOIP servic
 
 ### How to configure
 
-### Maintenance operations
-
 ### How can I be sure it works?
 
-### Troubleshooting/ debugging
