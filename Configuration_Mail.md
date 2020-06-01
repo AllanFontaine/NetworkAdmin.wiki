@@ -7,6 +7,8 @@ Edit the files .env and env-mailserver to your liking:
 * docker-compose up -d mail
 #### Create an email account
 * sudo ./setup.sh email add <"user@domain"> [<"password">]
+#### Create an email account
+* sudo ./setup.sh email delete <"user@domain">
 #### Generate DKIM keys
 * sudo ./setup.sh config dkim
 #### Restart and update the container
