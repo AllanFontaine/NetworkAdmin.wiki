@@ -8,6 +8,11 @@ NetworkAdmin/Projet admin réseau/DMZ_Emile/SOA/ <br>
 docker build -t soa . <br>
 #### then run the command to run the docker image: <br>
 docker run -dit -p 53:53/udp soa <br>
+#### go into the docker and start the service: <br>
+
+docker exec -it <id_docker> bash
+
+service bind9 start
 
 ## Maintenance operations
 
