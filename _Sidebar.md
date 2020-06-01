@@ -5,7 +5,7 @@
    1.4 [**Vps informations**](https://github.com/AllanFontaine/NetworkAdmin/wiki/VPS-Adresses)
 2. **Reports & Shemas** <br>
    2.1 [**Reports**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Reports)<br>
-   2.2 [**Shemas**]()
+   2.2 [**Shemas**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Shemas)
 3. **Installation** <br>
    3.1 [**Service DNS**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Services_DNS)<br>
    3.2 [**Service Web**](https://github.com/AllanFontaine/NetworkAdmin/wiki/Services_Web)<br>
