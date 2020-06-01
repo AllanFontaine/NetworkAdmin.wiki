@@ -11,9 +11,6 @@ NetworkAdmin/Projet admin réseau/DMZ_Emile/SOA/ <br>
 #### go into the docker and start the service: <br>
 * docker exec -it <id_docker> bash <br>
 * service bind9 start <br>
-
-## Maintenance operations
-
 ## How can I be sure it works?
 On vps, exec a user and dig@ip
 
